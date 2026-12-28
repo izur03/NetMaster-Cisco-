@@ -1,0 +1,6 @@
+{
+  "name": "NetMaster — Cisco Networking Certification Master",
+  "description": "Platform pembelajaran jaringan enterprise CCNA, CCNP Enterprise, dan CCIE Enterprise dengan kurikulum terstruktur, CLI Trainer, Network Lab Simulator, Subnetting, Routing Trainer, Troubleshooting, Exam Simulator, dan AI Network Tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
